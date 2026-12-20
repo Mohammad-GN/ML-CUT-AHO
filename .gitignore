@@ -28,3 +28,7 @@ dist/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Local mathematical reports (not tracked in Git)
+docs/milestone2_mathematical_guide.pdf
+docs/milestone2_mathematical_guide.tex
