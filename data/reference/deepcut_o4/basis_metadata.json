@@ -1,0 +1,561 @@
+{
+  "schema_version": "1.1",
+  "project": "ML-CUT-AHO",
+  "milestone": "Stage B - DeepCUTOrderTruncation(M=4) Sparse Export",
+  "model_conventions": {
+    "hamiltonian": "H = (1/2) p^2 + (1/2) omega^2 x^2 + g x^4",
+    "units": "hbar = m = 1",
+    "default_omega": 1.0,
+    "initial_condition_formula": "h_k(0) = omega * c0_unit[k] + (g / omega^2) * c1_unit[k]",
+    "parity_symmetry": "Even parity only: (m + n) mod 2 == 0"
+  },
+  "reference_cut_configuration": {
+    "reference_generator": "MKU",
+    "truncation": "DeepCUTOrder(order=4)",
+    "symmetry": "HermitianSymmetry",
+    "max_order": 4,
+    "is_perturbative": true,
+    "pair_order_mask": "O_min(B_p) + O_min(A_c) <= 4",
+    "flow_equation": "dh_k/dl = sum_{(k,p,c) in sparse} D_tilde[k, p, c] * eta_p(h, l) * h_c",
+    "mku_generator_mapping": "eta_p(h) = h[off_diagonal_indices[p]]"
+  },
+  "dimensions": {
+    "N": 15,
+    "P": 9,
+    "N_diagonal": 6,
+    "num_groups": 8,
+    "D_tilde_shape": [
+      15,
+      9,
+      15
+    ],
+    "D_tilde_nnz": 178,
+    "reference_num_raw_constants": 178,
+    "reference_num_combined_terms": 111
+  },
+  "rod_conventions": {
+    "default": "rod_weighted",
+    "rod_weighted": "sqrt(sum_p off_diagonal_weights[p] * h[off_diagonal_indices[p]]^2)",
+    "rod_rep": "sqrt(sum_p h[off_diagonal_indices[p]]^2)",
+    "hermitian_symmetry_relation": "rod_weighted == sqrt(2) * rod_rep"
+  },
+  "spectrum_conventions": {
+    "diagonal_energy_formula": "<n| H_eff |n> = sum_{k <= n} h[diag_idx(k)] * n! / (n - k)!",
+    "diagonal_indices": [
+      0,
+      1,
+      2,
+      6,
+      9,
+      12
+    ],
+    "diagonal_orders": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "generator_groups_by_band_and_omin": [
+    {
+      "group_id": 0,
+      "descriptor": {
+        "abs_delta_n": 2,
+        "O_min": 1
+      },
+      "size": 2,
+      "members": [
+        {
+          "generator_index": 0,
+          "hamiltonian_index": 3,
+          "m": 2,
+          "n": 0,
+          "degree": 2,
+          "label": "a†^2 - a^2"
+        },
+        {
+          "generator_index": 1,
+          "hamiltonian_index": 4,
+          "m": 3,
+          "n": 1,
+          "degree": 4,
+          "label": "a†^3 a - a† a^3"
+        }
+      ]
+    },
+    {
+      "group_id": 1,
+      "descriptor": {
+        "abs_delta_n": 2,
+        "O_min": 2
+      },
+      "size": 1,
+      "members": [
+        {
+          "generator_index": 3,
+          "hamiltonian_index": 7,
+          "m": 4,
+          "n": 2,
+          "degree": 6,
+          "label": "a†^4 a^2 - a†^2 a^4"
+        }
+      ]
+    },
+    {
+      "group_id": 2,
+      "descriptor": {
+        "abs_delta_n": 2,
+        "O_min": 3
+      },
+      "size": 1,
+      "members": [
+        {
+          "generator_index": 5,
+          "hamiltonian_index": 10,
+          "m": 5,
+          "n": 3,
+          "degree": 8,
+          "label": "a†^5 a^3 - a†^3 a^5"
+        }
+      ]
+    },
+    {
+      "group_id": 3,
+      "descriptor": {
+        "abs_delta_n": 2,
+        "O_min": 4
+      },
+      "size": 1,
+      "members": [
+        {
+          "generator_index": 7,
+          "hamiltonian_index": 13,
+          "m": 6,
+          "n": 4,
+          "degree": 10,
+          "label": "a†^6 a^4 - a†^4 a^6"
+        }
+      ]
+    },
+    {
+      "group_id": 4,
+      "descriptor": {
+        "abs_delta_n": 4,
+        "O_min": 1
+      },
+      "size": 1,
+      "members": [
+        {
+          "generator_index": 2,
+          "hamiltonian_index": 5,
+          "m": 4,
+          "n": 0,
+          "degree": 4,
+          "label": "a†^4 - a^4"
+        }
+      ]
+    },
+    {
+      "group_id": 5,
+      "descriptor": {
+        "abs_delta_n": 4,
+        "O_min": 2
+      },
+      "size": 1,
+      "members": [
+        {
+          "generator_index": 4,
+          "hamiltonian_index": 8,
+          "m": 5,
+          "n": 1,
+          "degree": 6,
+          "label": "a†^5 a - a† a^5"
+        }
+      ]
+    },
+    {
+      "group_id": 6,
+      "descriptor": {
+        "abs_delta_n": 4,
+        "O_min": 3
+      },
+      "size": 1,
+      "members": [
+        {
+          "generator_index": 6,
+          "hamiltonian_index": 11,
+          "m": 6,
+          "n": 2,
+          "degree": 8,
+          "label": "a†^6 a^2 - a†^2 a^6"
+        }
+      ]
+    },
+    {
+      "group_id": 7,
+      "descriptor": {
+        "abs_delta_n": 4,
+        "O_min": 4
+      },
+      "size": 1,
+      "members": [
+        {
+          "generator_index": 8,
+          "hamiltonian_index": 14,
+          "m": 7,
+          "n": 3,
+          "degree": 10,
+          "label": "a†^7 a^3 - a†^3 a^7"
+        }
+      ]
+    }
+  ],
+  "hamiltonian_basis": [
+    {
+      "index": 0,
+      "m": 0,
+      "n": 0,
+      "degree": 0,
+      "band": 0,
+      "parity": 0,
+      "is_diagonal": true,
+      "orbit_weight": 1,
+      "min_order": 0,
+      "in_generator": false,
+      "label": "1",
+      "h0_unit_coeff": "1/2",
+      "v_unit_coeff": "3/4"
+    },
+    {
+      "index": 1,
+      "m": 1,
+      "n": 1,
+      "degree": 2,
+      "band": 0,
+      "parity": 0,
+      "is_diagonal": true,
+      "orbit_weight": 1,
+      "min_order": 0,
+      "in_generator": false,
+      "label": "a† a",
+      "h0_unit_coeff": "1",
+      "v_unit_coeff": "3"
+    },
+    {
+      "index": 2,
+      "m": 2,
+      "n": 2,
+      "degree": 4,
+      "band": 0,
+      "parity": 0,
+      "is_diagonal": true,
+      "orbit_weight": 1,
+      "min_order": 1,
+      "in_generator": false,
+      "label": "a†^2 a^2",
+      "h0_unit_coeff": "0",
+      "v_unit_coeff": "3/2"
+    },
+    {
+      "index": 3,
+      "m": 2,
+      "n": 0,
+      "degree": 2,
+      "band": 2,
+      "parity": 0,
+      "is_diagonal": false,
+      "orbit_weight": 2,
+      "min_order": 1,
+      "in_generator": true,
+      "label": "a†^2 + a^2",
+      "h0_unit_coeff": "0",
+      "v_unit_coeff": "3/2"
+    },
+    {
+      "index": 4,
+      "m": 3,
+      "n": 1,
+      "degree": 4,
+      "band": 2,
+      "parity": 0,
+      "is_diagonal": false,
+      "orbit_weight": 2,
+      "min_order": 1,
+      "in_generator": true,
+      "label": "a†^3 a + a† a^3",
+      "h0_unit_coeff": "0",
+      "v_unit_coeff": "1"
+    },
+    {
+      "index": 5,
+      "m": 4,
+      "n": 0,
+      "degree": 4,
+      "band": 4,
+      "parity": 0,
+      "is_diagonal": false,
+      "orbit_weight": 2,
+      "min_order": 1,
+      "in_generator": true,
+      "label": "a†^4 + a^4",
+      "h0_unit_coeff": "0",
+      "v_unit_coeff": "1/4"
+    },
+    {
+      "index": 6,
+      "m": 3,
+      "n": 3,
+      "degree": 6,
+      "band": 0,
+      "parity": 0,
+      "is_diagonal": true,
+      "orbit_weight": 1,
+      "min_order": 2,
+      "in_generator": false,
+      "label": "a†^3 a^3",
+      "h0_unit_coeff": "0",
+      "v_unit_coeff": "0"
+    },
+    {
+      "index": 7,
+      "m": 4,
+      "n": 2,
+      "degree": 6,
+      "band": 2,
+      "parity": 0,
+      "is_diagonal": false,
+      "orbit_weight": 2,
+      "min_order": 2,
+      "in_generator": true,
+      "label": "a†^4 a^2 + a†^2 a^4",
+      "h0_unit_coeff": "0",
+      "v_unit_coeff": "0"
+    },
+    {
+      "index": 8,
+      "m": 5,
+      "n": 1,
+      "degree": 6,
+      "band": 4,
+      "parity": 0,
+      "is_diagonal": false,
+      "orbit_weight": 2,
+      "min_order": 2,
+      "in_generator": true,
+      "label": "a†^5 a + a† a^5",
+      "h0_unit_coeff": "0",
+      "v_unit_coeff": "0"
+    },
+    {
+      "index": 9,
+      "m": 4,
+      "n": 4,
+      "degree": 8,
+      "band": 0,
+      "parity": 0,
+      "is_diagonal": true,
+      "orbit_weight": 1,
+      "min_order": 3,
+      "in_generator": false,
+      "label": "a†^4 a^4",
+      "h0_unit_coeff": "0",
+      "v_unit_coeff": "0"
+    },
+    {
+      "index": 10,
+      "m": 5,
+      "n": 3,
+      "degree": 8,
+      "band": 2,
+      "parity": 0,
+      "is_diagonal": false,
+      "orbit_weight": 2,
+      "min_order": 3,
+      "in_generator": true,
+      "label": "a†^5 a^3 + a†^3 a^5",
+      "h0_unit_coeff": "0",
+      "v_unit_coeff": "0"
+    },
+    {
+      "index": 11,
+      "m": 6,
+      "n": 2,
+      "degree": 8,
+      "band": 4,
+      "parity": 0,
+      "is_diagonal": false,
+      "orbit_weight": 2,
+      "min_order": 3,
+      "in_generator": true,
+      "label": "a†^6 a^2 + a†^2 a^6",
+      "h0_unit_coeff": "0",
+      "v_unit_coeff": "0"
+    },
+    {
+      "index": 12,
+      "m": 5,
+      "n": 5,
+      "degree": 10,
+      "band": 0,
+      "parity": 0,
+      "is_diagonal": true,
+      "orbit_weight": 1,
+      "min_order": 4,
+      "in_generator": false,
+      "label": "a†^5 a^5",
+      "h0_unit_coeff": "0",
+      "v_unit_coeff": "0"
+    },
+    {
+      "index": 13,
+      "m": 6,
+      "n": 4,
+      "degree": 10,
+      "band": 2,
+      "parity": 0,
+      "is_diagonal": false,
+      "orbit_weight": 2,
+      "min_order": 4,
+      "in_generator": true,
+      "label": "a†^6 a^4 + a†^4 a^6",
+      "h0_unit_coeff": "0",
+      "v_unit_coeff": "0"
+    },
+    {
+      "index": 14,
+      "m": 7,
+      "n": 3,
+      "degree": 10,
+      "band": 4,
+      "parity": 0,
+      "is_diagonal": false,
+      "orbit_weight": 2,
+      "min_order": 4,
+      "in_generator": true,
+      "label": "a†^7 a^3 + a†^3 a^7",
+      "h0_unit_coeff": "0",
+      "v_unit_coeff": "0"
+    }
+  ],
+  "generator_basis": [
+    {
+      "index": 0,
+      "hamiltonian_index": 3,
+      "m": 2,
+      "n": 0,
+      "degree": 2,
+      "band": 2,
+      "min_order": 1,
+      "group_id": 0,
+      "parity": 0,
+      "orbit_weight": 2,
+      "label": "a†^2 - a^2"
+    },
+    {
+      "index": 1,
+      "hamiltonian_index": 4,
+      "m": 3,
+      "n": 1,
+      "degree": 4,
+      "band": 2,
+      "min_order": 1,
+      "group_id": 0,
+      "parity": 0,
+      "orbit_weight": 2,
+      "label": "a†^3 a - a† a^3"
+    },
+    {
+      "index": 2,
+      "hamiltonian_index": 5,
+      "m": 4,
+      "n": 0,
+      "degree": 4,
+      "band": 4,
+      "min_order": 1,
+      "group_id": 4,
+      "parity": 0,
+      "orbit_weight": 2,
+      "label": "a†^4 - a^4"
+    },
+    {
+      "index": 3,
+      "hamiltonian_index": 7,
+      "m": 4,
+      "n": 2,
+      "degree": 6,
+      "band": 2,
+      "min_order": 2,
+      "group_id": 1,
+      "parity": 0,
+      "orbit_weight": 2,
+      "label": "a†^4 a^2 - a†^2 a^4"
+    },
+    {
+      "index": 4,
+      "hamiltonian_index": 8,
+      "m": 5,
+      "n": 1,
+      "degree": 6,
+      "band": 4,
+      "min_order": 2,
+      "group_id": 5,
+      "parity": 0,
+      "orbit_weight": 2,
+      "label": "a†^5 a - a† a^5"
+    },
+    {
+      "index": 5,
+      "hamiltonian_index": 10,
+      "m": 5,
+      "n": 3,
+      "degree": 8,
+      "band": 2,
+      "min_order": 3,
+      "group_id": 2,
+      "parity": 0,
+      "orbit_weight": 2,
+      "label": "a†^5 a^3 - a†^3 a^5"
+    },
+    {
+      "index": 6,
+      "hamiltonian_index": 11,
+      "m": 6,
+      "n": 2,
+      "degree": 8,
+      "band": 4,
+      "min_order": 3,
+      "group_id": 6,
+      "parity": 0,
+      "orbit_weight": 2,
+      "label": "a†^6 a^2 - a†^2 a^6"
+    },
+    {
+      "index": 7,
+      "hamiltonian_index": 13,
+      "m": 6,
+      "n": 4,
+      "degree": 10,
+      "band": 2,
+      "min_order": 4,
+      "group_id": 3,
+      "parity": 0,
+      "orbit_weight": 2,
+      "label": "a†^6 a^4 - a†^4 a^6"
+    },
+    {
+      "index": 8,
+      "hamiltonian_index": 14,
+      "m": 7,
+      "n": 3,
+      "degree": 10,
+      "band": 4,
+      "min_order": 4,
+      "group_id": 7,
+      "parity": 0,
+      "orbit_weight": 2,
+      "label": "a†^7 a^3 - a†^3 a^7"
+    }
+  ]
+}
