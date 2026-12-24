@@ -1,0 +1,5 @@
+# Minimal runtime dependencies for Kaggle energy-spectrum bundle
+# (Kaggle Python environments already ship with numpy, torch, and matplotlib.)
+numpy>=1.24
+torch>=2.0
+matplotlib>=3.5

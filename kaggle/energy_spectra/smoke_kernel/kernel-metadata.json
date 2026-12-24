@@ -1,0 +1,16 @@
+{
+  "id": "mohammadgn/ml-cut-aho-smoke-test",
+  "title": "ML-CUT-AHO Smoke Test",
+  "code_file": "smoke_test_and_benchmark.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "true",
+  "enable_tpu": "false",
+  "enable_internet": "false",
+  "dataset_sources": [
+    "mohammadgn/ml-cut-aho-energy-spectra"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}
