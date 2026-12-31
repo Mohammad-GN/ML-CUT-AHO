@@ -1,0 +1,6 @@
+=== Stage 2A Phase III — Approach B (couplings=[4.0]) ===
+[Approach B] b_g4.0_p9_N120         (1009.8s) | inv_init=(all:43,phys:0) r_end=2.11e-10 ell8=0.8 d>2eps=True phys=[0, 1, 2] T1=False T2=False maxE_err=4.73e-10
+[Approach B] b_g4.0_p3_N120         (2132.2s) | inv_init=(all: 4,phys:4) r_end=8.67e-10 ell8=0.9 d>2eps=False phys=[0, 1, 6] T1=False T2=False maxE_err=1.93e+01
+[Approach B] b_g4.0_p5_N120         (3112.3s) | inv_init=(all:15,phys:1) r_end=4.29e-10 ell8=0.8500000000000001 d>2eps=True phys=[0, 1, 2] T1=False T2=False maxE_err=5.01e-09
+[Approach B] b_g4.0_p7_N120         (3230.7s) | inv_init=(all:29,phys:0) r_end=2.37e-10 ell8=0.8 d>2eps=True phys=[0, 1, 2] T1=False T2=False maxE_err=1.37e-09
+=== Approach B batch complete in 3230.8s ===

@@ -1,0 +1,37 @@
+{
+  "kernel_id": "mohammadgn/ml-cut-aho-stage2a-approach-b-g4",
+  "dataset_source": "mohammadgn/ml-cut-aho-stage2a-g4",
+  "start_utc": "2026-12-30T23:28:34.629123+00:00",
+  "end_utc": "2026-12-31T00:22:31.129907+00:00",
+  "total_wall_time_s": 3236.500800265,
+  "approach_b_g4_wall_time_s": 3231.083983166,
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.1.3",
+    "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "cpu_count": 4,
+    "platform": "Linux-6.18.67+-x86_64-with-glibc2.39",
+    "compile_cmd": "gcc -O3 -shared -fPIC /kaggle/working/work_repo/stage1_matrix_cut_p0/src/_fast_rk4.c -o /kaggle/working/work_repo/stage1_matrix_cut_p0/src/_fast_rk4.so -llapack -lopenblas -lm"
+  },
+  "parameters": {
+    "g": 4.0,
+    "omega": 1.0,
+    "n_cut_star": 120,
+    "p_buf_candidates": [
+      3,
+      5,
+      7,
+      9
+    ],
+    "p_even_phys": 2,
+    "p_odd_phys": 1,
+    "generator": "block_swm",
+    "phi": 1.0,
+    "delta": 1.0,
+    "dt": 5e-06,
+    "dt2": 2.5e-06,
+    "ell_max": 1.2,
+    "save_dt": 0.05,
+    "rk4_check": "2-step"
+  }
+}

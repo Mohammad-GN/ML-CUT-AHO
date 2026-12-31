@@ -1,0 +1,8 @@
+{
+  "kernel_id": "mohammadgn/ml-cut-aho-stage-2a-approach-b-g4",
+  "kernel_version": 1,
+  "dataset_id": "mohammadgn/ml-cut-aho-stage2a-g4",
+  "url": "https://www.kaggle.com/code/mohammadgn/ml-cut-aho-stage-2a-approach-b-g4",
+  "expected_outputs_dir": "/kaggle/working/stage2a_g4_out",
+  "local_download_dir": "stage2a_reference_buffer/kaggle_g4/kaggle_out"
+}

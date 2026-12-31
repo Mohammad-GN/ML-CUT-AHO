@@ -1,0 +1,30 @@
+{
+  "git_status_short": "?? stage1_matrix_cut/\n?? stage1_matrix_cut_p0/\n",
+  "git_diff_stat": "",
+  "sha256": {
+    "stage1_matrix_cut/src/__init__.py": "2eaff3c00748f3699ff04a968286e1bc96d57ac407d309b650231abd3b05da9c",
+    "stage1_matrix_cut/src/_fast_rk4.c": "3e7f4f6b8abf4a1c2efd8e8953b6c2ab2f77f544d7917895c37a936350b00539",
+    "stage1_matrix_cut/src/_fast_rk4.so": "1dfae4200fa64ac9cf72b39bf944125ed9400a80e93d1e06bb02202417a9dbcb",
+    "stage1_matrix_cut/src/diagnostics.py": "97eb5366b76e57adfc106fb73304fb0f6992ca19e089e41932a9e800fb341c85",
+    "stage1_matrix_cut/src/fast_backend.py": "27f1806c30c6b73d43d2a94d459d2b37bda4a86c448907fe082e921aea13a45f",
+    "stage1_matrix_cut/src/generators.py": "158d5900200ac8a91bb32fca85eabdde8060b154f77d675ced71d6dc19c3ea74",
+    "stage1_matrix_cut/src/hamiltonian.py": "ad817a9c6d078b2b4aa379f416faf5b93865b7743fdfe183cca6c97e99a54b2f",
+    "stage1_matrix_cut/src/integrator.py": "52c2569782ccf175323947e9d4791b1223d4cfa6cfda6512b1489a2322e4db6e",
+    "stage1_matrix_cut/src/resonance.py": "1062853db3548cb70a1ff88c26c5e5dd92835963bcc7afa0084e43d9c74d54ea",
+    "stage1_matrix_cut_p0/src/__init__.py": "2eaff3c00748f3699ff04a968286e1bc96d57ac407d309b650231abd3b05da9c",
+    "stage1_matrix_cut_p0/src/_fast_rk4.c": "cc2c730ea335cbbe70774b53b73aa30e6d8b17fdedc835d9deff000c443401a2",
+    "stage1_matrix_cut_p0/src/_fast_rk4.so": "54262c96621f4c3a03bc68945641df56f67a059043e555c1c8669db31f975e43",
+    "stage1_matrix_cut_p0/src/diagnostics.py": "9cf2727d4174cd48915ec0cb430e8d518072e1136f2dfe20cb1883fb918ed31f",
+    "stage1_matrix_cut_p0/src/fast_backend.py": "66e4ffd1274ffd5f0f8b8a8bca58d3cdd04ddc2111ee3d4fb315a905e38313e2",
+    "stage1_matrix_cut_p0/src/generators.py": "158d5900200ac8a91bb32fca85eabdde8060b154f77d675ced71d6dc19c3ea74",
+    "stage1_matrix_cut_p0/src/hamiltonian.py": "ad817a9c6d078b2b4aa379f416faf5b93865b7743fdfe183cca6c97e99a54b2f",
+    "stage1_matrix_cut_p0/src/integrator.py": "c014795dd45141a8b3f9e2311fa5eb2bc8df4d35d8e64f687cd6dcb14a2b8d23",
+    "stage1_matrix_cut_p0/src/resonance.py": "1062853db3548cb70a1ff88c26c5e5dd92835963bcc7afa0084e43d9c74d54ea",
+    "stage1_matrix_cut_p0/tests/test_stage1_matrix_cut.py": "e7aa38fbe081e420136a5493440c835445d413d7bd0cf44871b3e0096103885d",
+    "stage1_matrix_cut/results/ed_cutoff_convergence.json": "c3fb0d2c96136018a64420335280591158f7adfdffcb0fe99f1f7057e11e5da6",
+    "stage1_matrix_cut_p0/results/stage1b_p1_summary.json": "391cf3b0f5c85a66237d4e82ace3a9c8312240731e88c1e27f8d22bf47f1a80b",
+    "stage1_matrix_cut_p0/results/stage1b_p2_summary.json": "e42e06e09dccc6facfd33fc212c53666ff7b292dfaea12d5d09d57ecb1d725eb",
+    "stage1_matrix_cut_p0/results/stage1b_p1_block_results.csv": "aeddf493027ba6f50ac07830368edb1b1dd9b9d63c1d12a6a1049de330244957",
+    "stage1_matrix_cut_p0/results/stage1b_p2_block_results.csv": "3658d8a3529867512079ad7038da5c358be79155a777368a0b565a168f396f34"
+  }
+}

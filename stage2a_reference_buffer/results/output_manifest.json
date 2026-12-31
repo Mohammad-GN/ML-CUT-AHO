@@ -1,0 +1,38 @@
+{
+  "status": "COMPLETE",
+  "missing_expected_outputs": [],
+  "files": {
+    "approach_b/b_g4.0_p3_N120.json": {
+      "size_bytes": 24901,
+      "sha256": "615efeae68c0febf2a1392231c0b14f3e26f2bfb8bac01127ab840f146230693"
+    },
+    "approach_b/b_g4.0_p5_N120.json": {
+      "size_bytes": 32900,
+      "sha256": "75e4897314d9432e83b5a961bb1b922e1d2883c55484841f332023ab014fd334"
+    },
+    "approach_b/b_g4.0_p7_N120.json": {
+      "size_bytes": 27103,
+      "sha256": "455d55baece34d898bd7c72370d3fd5f7b92c2b9993cb75b5cf3ff0bbe7c6198"
+    },
+    "approach_b/b_g4.0_p9_N120.json": {
+      "size_bytes": 28736,
+      "sha256": "980e7d63bb6778187505086c1f35e96386cd3c2ff665a54446bc431a0fbaff8c"
+    },
+    "approach_b_results.csv": {
+      "size_bytes": 4139,
+      "sha256": "f2dd51e4a7f973011aba53edbcd206fb142d98a2b5e39c82e3dbaa71d65468af"
+    },
+    "approach_b_summary.json": {
+      "size_bytes": 461293,
+      "sha256": "74456707947ae522306fcdc6e18739767bda86973a084173f8917072b3823734"
+    },
+    "kaggle_run_metadata.json": {
+      "size_bytes": 1066,
+      "sha256": "de23514f81c11234546f0788d201092f2961842f0e078e37e5c9e33bc7be4d41"
+    },
+    "run_approach_b_g4.log": {
+      "size_bytes": 761,
+      "sha256": "e72bfff5c2f846834c632dc4752474945d010143435a9b99b2fd3f1b270222f1"
+    }
+  }
+}

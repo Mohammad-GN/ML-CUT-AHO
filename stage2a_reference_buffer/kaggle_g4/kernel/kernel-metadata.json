@@ -1,0 +1,16 @@
+{
+  "id": "mohammadgn/ml-cut-aho-stage-2a-approach-b-g4",
+  "title": "ML-CUT-AHO Stage 2A Approach B g4",
+  "code_file": "stage2a_approach_b_g4.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_tpu": "false",
+  "enable_internet": "false",
+  "dataset_sources": [
+    "mohammadgn/ml-cut-aho-stage2a-g4"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}
