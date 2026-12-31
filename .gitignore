@@ -39,3 +39,8 @@ kaggle/**/production_out*/
 kaggle/**/energy_spectra_out/
 kaggle/**/checkpoints/
 kaggle/**/.ipynb_checkpoints/
+stage2a_reference_buffer/kaggle_g4/dataset_upload/
+stage2a_reference_buffer/kaggle_g4/kaggle_out/
+
+# Compiled shared libraries (rebuild natively per host from .c source)
+*.so
