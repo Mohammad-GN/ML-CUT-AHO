@@ -1,0 +1,33 @@
+{
+  "experiment": "<EXPERIMENT_NAME>",
+  "created_utc": "<ISO8601_UTC>",
+  "execution_target": "kaggle_cpu",
+  "kernel_id": "mohammadgn/<kernel-slug>",
+  "dataset_id": "mohammadgn/<dataset-slug>",
+  "parameters": {
+    "model": "quartic_aho",
+    "omega": 1.0,
+    "couplings": [],
+    "n_cut_star": 100,
+    "generator": "block_swm",
+    "dt": 1.0e-5,
+    "ell_max": 2.0,
+    "save_dt": 0.05
+  },
+  "tolerances_preserved": {
+    "R_target": "< 1e-8",
+    "Reb_max": "< 1e-10",
+    "eps_spec_low3": "< 1e-11",
+    "eps_spec_rel": "< 1e-11",
+    "eps_frob": "< 1e-11",
+    "eps_herm": "< 1e-14",
+    "traj12": "< 1e-9",
+    "e12": "< 1e-11"
+  },
+  "expected_outputs": [
+    "summary.json",
+    "results.csv",
+    "kaggle_run_metadata.json",
+    "output_manifest.json"
+  ]
+}
