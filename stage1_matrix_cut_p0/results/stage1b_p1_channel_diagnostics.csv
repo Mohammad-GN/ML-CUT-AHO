@@ -1,0 +1,7 @@
+g,generator,init_total_lyap,init_pos_ch_count,init_pos_ch_sum,init_inv_ch_count,dense_ckpts_with_pos_ch,dense_max_pos_ch_sum,cluster_invariant_across_1e6_1e4_1e2,max_coupling_diff_1e6_vs_1e4,max_coupling_diff_1e2_vs_1e4,max_cluster_dim_1e4,dense_gap_local_minima_below_0p1_count
+0.25,block_swm,-3.521956e+02,0,0.000000e+00,0,0,0.000000e+00,True,0.000e+00,0.000e+00,1,0
+0.25,fixed_sign_pq,-3.525469e+02,0,0.000000e+00,0,0,0.000000e+00,True,0.000e+00,0.000e+00,1,0
+0.5,block_swm,-2.570453e+03,0,0.000000e+00,0,0,0.000000e+00,True,0.000e+00,0.000e+00,1,0
+0.5,fixed_sign_pq,-2.572875e+03,0,0.000000e+00,0,0,0.000000e+00,True,0.000e+00,0.000e+00,1,0
+1.0,block_swm,-1.974191e+04,0,0.000000e+00,1,0,0.000000e+00,True,0.000e+00,0.000e+00,1,1
+1.0,fixed_sign_pq,-1.959300e+04,1,7.496671e+01,1,17,7.496671e+01,True,0.000e+00,0.000e+00,1,1

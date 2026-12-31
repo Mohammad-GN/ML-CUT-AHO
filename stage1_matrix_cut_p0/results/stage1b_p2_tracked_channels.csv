@@ -1,0 +1,7 @@
+generator,channel_id,sector,dense_ell_end,init_signed_gap,final_signed_gap,min_abs_signed_gap,init_coupling_norm,max_coupling_norm,final_coupling_norm,init_lyap,max_lyap,pos_lyap_ckpts,n_sign_changes,crossing_ells,crossing_res_gaps,n_local_mins_lt_0p1,min_p_overlap_fro2,min_q_overlap_fro2,cluster_invariant_1e6_1e4_1e2
+block_swm,even_p1_q0,even,2.50,-12.395555,-7.177395,4.1356e+00,4.662156,4.662156,0.000000,-5.3885e+02,-1.8947e-13,0,0,,,0,0.9999584807,0.9999613347,True
+block_swm,even_p1_q1,even,2.50,-3.718473,8.309681,1.2862e-01,5.824772,5.824772,0.000000,-2.5202e+02,-3.3892e-16,0,1,0.00572514,3.73e-08,0,0.9999584807,0.9999613308,True
+block_swm,odd_p0_q0,odd,2.50,-0.627094,6.434455,5.0825e-02,2.949225,2.949225,0.000000,-6.0658e+00,-1.5156e-12,0,1,0.00219745,8.18e-10,1,1.0000000000,0.9999935123,True
+fixed_sign_pq,even_p1_q0,even,0.20,-12.395555,6.729083,6.3190e-03,4.662156,4.662156,1.233868,5.3885e+02,5.3885e+02,27,1,0.02696388,5.76e-09,1,0.9999558452,0.9999400279,True
+fixed_sign_pq,even_p1_q1,even,0.20,-3.718473,15.246354,3.3056e-01,5.824772,5.824772,0.406606,2.5232e+02,2.5232e+02,4,1,0.00337196,4.71e-08,0,0.9999558452,0.9998726228,True
+fixed_sign_pq,odd_p0_q0,odd,0.20,-0.627094,6.195803,3.9326e-02,2.949225,2.949225,0.858296,1.0909e+01,1.0909e+01,2,1,0.00186780,1.14e-08,1,1.0000000000,0.9999886068,True
